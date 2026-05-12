@@ -1,0 +1,16 @@
+{
+  "splash_image": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/spiritual-gemv1-39818720-c204b.firebasestorage.app/o/prabhupadardua_1750177261339.jpg?alt=media&token=6390b2a3-f368-46ba-874a-07b889eff5c5",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Srila Prabhupada Nature Walk",
+    "hint": "spiritual master"
+  },
+  "app_logo": {
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyTDQuNSA5TDEyIDIyTDE5LjUgOUwxMiAyWiIvPjxwYXRoIGQ9Ik0xMiAyTDkgOUwxMiAxMkwxNSA5TDEyIDJaIiBmaWxsPSIjZmZmZmZmODAiLz48Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iMSIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSIyMCIgY3k9IjUiIHI9IjEuNSIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjE4IiByPSIwLjgiIGZpbGw9IndoaXRlIi8+PC9zdmc+",
+    "width": 200,
+    "height": 200,
+    "alt": "FOLK Gems Logo",
+    "hint": "diamond icon"
+  }
+}
